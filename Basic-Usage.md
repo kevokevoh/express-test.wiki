@@ -13,16 +13,19 @@ Returns the selected id cordinates
 `POST :api/fences`
 
 Expected payload: {name:"The cool Place",location:[34,25],radius:4500}
+
 Returns all locations around location with defined radius.
 
 `POST :/api/fences/box`
 
 Expected payload: {name:"The cool Place",location:[34,25],length:4000,width:5000}
+
 Returns all box locations with the point as the center of the rectangle.
 
 `POST :/api/fences/polygon`
 
 Expected payload {location:[34,56]}
+
 Returns the polygon that that point is in.
 
 `DELETE :/api/fences/id`
@@ -30,6 +33,7 @@ Returns the polygon that that point is in.
 Deletes the specific id cordinated in DB.
 
 **PS: When posting to API ensure you include in headers {Content-Type:Application/json}**
+`All other coordinates other than location are in metres`
 
 **Created features/Rest but no endpoints yet:-**
 
@@ -50,3 +54,14 @@ https://raw.githubusercontent.com/mongodb/docs-assets/geospatial/restaurants.jso
 Polygons data:
 
 https://raw.githubusercontent.com/mongodb/docs-assets/geospatial/neighborhoods.json
+
+
+**Basic HTTP tests:**
+I will update this to be more comprehensive
+
+Ensure you have the dependencies installed then
+
+`cd geodata/tests`
+`mocha -R spec fences.js`
+
+Cheers
