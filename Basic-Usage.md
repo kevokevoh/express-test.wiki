@@ -63,6 +63,7 @@ I will update this to be more comprehensive
 Ensure you have the dependencies installed then
 
 `cd geodata/tests`
+
 `mocha -R spec fences.js`
 
 Cheers
