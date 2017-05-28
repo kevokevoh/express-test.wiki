@@ -55,6 +55,9 @@ Polygons data:
 
 https://raw.githubusercontent.com/mongodb/docs-assets/geospatial/neighborhoods.json
 
+**Be sure to index after you import the data into your db** 
+
+`db.collection.createIndex({<location field>: '2dsphere'})`
 
 **Basic HTTP tests:**
 
