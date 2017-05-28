@@ -32,7 +32,7 @@ Returns the polygon that that point is in.
 
 Deletes the specific id cordinated in DB.
 
-**PS: When posting to API ensure you include in headers {Content-Type:Application/json}**
+**PS: When posting to API ensure you include in headers {Content-Type:application/json}**
 `All other coordinates other than location are in metres`
 
 **Created features/Rest but no endpoints yet:-**
