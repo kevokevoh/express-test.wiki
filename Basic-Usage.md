@@ -12,6 +12,8 @@ Returns the selected id cordinates
 
 `POST :api/fences`
 
+**For all location payload [longitude, latitude]**
+
 Expected payload: {name:"The cool Place",location:[34,25],radius:4500}
 
 Returns all locations around location with defined radius.
